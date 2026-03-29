@@ -1,0 +1,11 @@
+Tiago Borges;tiago@email.com;12345678900;(11)99999-9999
+Lista de Usuários:
+Nome: Tiago Borges
+Email: tiago@email.com
+CPF: 12345678900
+Telefone: (11)99999-9999
+Lista de Usuários:
+Nome: Tiago Borges
+Email: tiago@email.com
+CPF: 12345678900
+Telefone: (11)99999-9999

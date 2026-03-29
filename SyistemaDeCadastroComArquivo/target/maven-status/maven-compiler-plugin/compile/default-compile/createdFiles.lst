@@ -1,0 +1,4 @@
+service\ArquivoService.class
+model\Usuario.class
+com\mycompany\syistemadecadastrocomarquivo\SyistemaDeCadastroComArquivo.class
+service\ValidadorService.class
